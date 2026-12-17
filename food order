@@ -1,0 +1,29 @@
+print("===== FOOD ORDERING SYSTEM =====")
+
+print("1. Pizza - Rs.150")
+print("2. Burger - Rs.100")
+print("3. Biryani - Rs.200")
+print("4. Sandwich - Rs.80")
+
+choice = int(input("Enter your choice: "))
+
+if choice == 1:
+    print("You selected Pizza")
+    print("Total: Rs.150")
+
+elif choice == 2:
+    print("You selected Burger")
+    print("Total: Rs.100")
+
+elif choice == 3:
+    print("You selected Biryani")
+    print("Total: Rs.200")
+
+elif choice == 4:
+    print("You selected Sandwich")
+    print("Total: Rs.80")
+
+else:
+    print("Invalid choice")
+
+print("Thank you for ordering!")
